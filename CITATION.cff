@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: "gatecount: exactly how many states does removing this check admit?"
+abstract: >-
+  exactly how many states does removing this check admit?
+authors:
+  - family-names: Harris
+    given-names: Nick
+repository-code: "https://github.com/nickharris808/gatecount"
+url: "https://github.com/nickharris808/gatecount"
+license: Apache-2.0
+type: software
+keywords:
+  - verification
+  - abstention
+  - reproducibility

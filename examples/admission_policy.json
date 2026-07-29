@@ -1,0 +1,6 @@
+{
+  "tenant_id":    { "lo": 0, "hi": 15 },
+  "entry_owner":  { "lo": 0, "hi": 15 },
+  "token_count":  { "lo": 0, "hi": 63 },
+  "is_prefix":    [0, 1]
+}
