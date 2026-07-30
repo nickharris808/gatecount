@@ -17,9 +17,13 @@ to agree on how much fuzzing is enough.
 
 ## Install
 
+**Not yet on PyPI.** The command below is the one that works today. It installs from this repository, pinned to a tag.
+
 ```bash
-pip install gatecount        # zero runtime dependencies
+pip install "git+https://github.com/nickharris808/gatecount@v0.1.0"
 ```
+
+`pip install gatecount` is the intended command once the name is published. **It 404s today**, which is why it is not the first step above. The tag is pinned rather than `@main` so a reader installs the exact code this README documents.
 
 ## 30-second quickstart
 
